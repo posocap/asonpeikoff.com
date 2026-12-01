@@ -346,3 +346,12 @@ p, h1, h2, blockquote { margin: 0; }
 .store .mono { font-weight: 800; font-size: 0.72rem; letter-spacing: -0.02em; line-height: 1; }
 .store .st-name { font-weight: 600; line-height: 1.2; }
 .store .st-sub { font-size: 0.78rem; color: var(--muted); line-height: 1.2; }
+
+/* Work with me */
+.offer-list { list-style: none; margin: 16px 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.offer { border: 1px solid color-mix(in srgb, var(--ink) 18%, transparent); border-top: 3px solid var(--accent); padding: 16px; display: flex; flex-direction: column; gap: 6px; }
+.offer-name { font-size: 18px; font-weight: 600; }
+.offer-terms { font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent); }
+.offer-desc { color: var(--muted); font-size: 15px; line-height: 1.45; }
+.offer-cta { font-weight: 600; }
+@media (max-width: 760px) { .offer-list { grid-template-columns: minmax(0, 1fr); } }

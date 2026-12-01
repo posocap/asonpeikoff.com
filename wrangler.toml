@@ -10,3 +10,6 @@ routes = [
 # Static site: serve everything in public/ as-is (no Worker script).
 [assets]
 directory = "./public"
+
+# Branch previews (wrangler preview needs this block, even empty).
+[previews]
