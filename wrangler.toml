@@ -10,3 +10,7 @@ routes = [
 # Static site: serve everything in public/ as-is (no Worker script).
 [assets]
 directory = "./public"
+
+# Required by Worker Previews (PR preview builds). Previews do not inherit
+# production settings; this static site has no bindings or vars to repeat.
+[previews]
