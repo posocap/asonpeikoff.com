@@ -2,12 +2,12 @@
  * Footer ad rotator — cross-promotes your sites. Drop on every site (add data-position="fixed" to the div on full-screen pages):
  *   <div id="footer-ads"></div>
  *   <script src="/footer-ads/footer-ad-rotator.js" defer></script>
- * Host the JPEGs at BASE (default /footer-ads/) on each site, or set data-base="https://host/footer-ads/" on the <script> tag to load them from another site.
+ * Host the JPEGs next to this script on each site, or set data-base (folder URL, trailing slash) on the <script> tag to load them from another site.
  * The banner for the current site is skipped automatically.
  */
 (function () {
   var cs = document.currentScript;
-  var BASE = (cs && cs.getAttribute("data-base")) || "/footer-ads/";          // change to e.g. "https://peikoff.net/footer-ads/" to share one copy
+  var BASE = (cs && cs.getAttribute("data-base")) || (cs && cs.src ? cs.src.replace(/[^\/]*$/, "") : "footer-ads/");   // folder this script is served from
   var INTERVAL_MS = 5000;
   var FADE_MS = 600;
   var ADS = [
